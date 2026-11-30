@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Гибрат Кайыржанов</title>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* layout: одна колонка, слева подписи разделов как в git log, справа содержание */
+:root{--bg:#f4f6f8;--panel:#ffffff;--ink:#14202b;--muted:#566775;--line:#d5dde4;--accent:#0b6e75;
+--display:'Unbounded',system-ui,sans-serif;--body:'IBM Plex Sans',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f171e;--panel:#17222b;--ink:#e6edf2;--muted:#9aacb9;--line:#2a3944;--accent:#5fc7cc;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f171e;--panel:#17222b;--ink:#e6edf2;--muted:#9aacb9;--line:#2a3944;--accent:#5fc7cc;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body)}
+main{max-width:940px;margin:0 auto;padding:48px 20px 64px}
+h1{font:700 clamp(28px,6vw,52px)/1.15 var(--display);margin:12px 0 16px}
+h2{font:500 17px/1.4 var(--display)}
+h3{font:600 17px/1.4 var(--body)}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.mono{font:400 14px/1.6 var(--mono);color:var(--muted)}
+.lead{max-width:62ch;font-size:19px}
+.links{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:20px}
+section{display:grid;grid-template-columns:220px 1fr;gap:16px 32px;border-top:1px solid var(--line);padding:32px 0}
+header{padding-bottom:36px}
+.stack{display:flex;flex-direction:column;gap:22px;max-width:62ch;min-width:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px}
+.card p{margin-top:6px}
+.tags{font:500 13px/1.8 var(--mono);color:var(--accent);margin-top:10px}
+ul{padding-left:18px;display:flex;flex-direction:column;gap:8px}
+.top-bar{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.theme-btn{flex:none;background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:6px 10px;border-radius:6px;font:500 13px/1.4 var(--mono);cursor:pointer}
+.theme-btn:hover{border-color:var(--accent);color:var(--ink)}
+.theme-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (max-width:700px){section{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="top-bar">
+    <p class="mono">Астана · кандидат на стажёра AI-разработчика в SkyWhisper и MonoLotus</p>
+    <button class="theme-btn" id="themeToggle" type="button">Сменить тему</button>
+  </div>
+  <h1>Гибрат<br>Кайыржанов</h1>
+  <p class="lead">Привет! Я студент 2 курса Astana IT University (Big Data). Автоматизирую процессы, подключаю AI через API и люблю разбираться, как программа устроена внутри.</p>
+  <p class="links">
+    <a href="https://github.com/kairzhanovgibrat-cmd" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a href="https://t.me/Rekvulluv" target="_blank" rel="noopener noreferrer">Telegram: @Rekvulluv</a>
+    <a href="mailto:Kairzhanovgibrat@gmail.com">Kairzhanovgibrat@gmail.com</a>
+    <a href="https://www.linkedin.com/in/gibrat-k/" target="_blank" rel="noopener noreferrer">linkedin.com/in/gibrat-k</a>
+  </p>
+</header>
+
+<section>
+  <h2>Интересы</h2>
+  <div class="stack">
+    <ul>
+      <li><b>AI в продуктах:</b> чат-боты и интеграция моделей в приложения через API.</li>
+      <li><b>Автоматизация:</b> убирать рутину скриптами.</li>
+      <li><b>Reverse engineering и информационная безопасность:</b> понимать логику ПО, когда нет исходников.</li>
+      <li><b>Наставничество:</b> курирую участника WorldSkills по разработке мобильных приложений, был в жюри хакатона колледжа «Болашак».</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Проекты</h2>
+  <div class="cards">
+    <article class="card"><h3>AI в приложениях</h3><p>Проектировал и подключал чат-ботов, интегрировал ИИ в приложения в реальном времени.</p><p class="tags">LLM · REST API · промптинг</p></article>
+    <article class="card"><h3>Скрипты для CorelDRAW</h3><p>Помог колледжу: ускорил рутинные операции и обработку данных.</p><p class="tags">автоматизация</p></article>
+    <article class="card"><h3>Машинное обучение</h3><p>Готовил данные, пробовал разные модели, разбирал ошибки и строил базовые ML-модели.</p><p class="tags">Python · ML</p></article>
+    <article class="card"><h3>Анализ программ без исходников</h3><p>Изучал байткод, ассемблер, регистры и память, чтобы понять поведение программ.</p><p class="tags">dnSpy · IDA · Ghidra · Wireshark</p></article>
+  </div>
+</section>
+
+<section>
+  <h2>Обучение</h2>
+  <div class="stack">
+    <div><h3>Astana IT University</h3><p>Анализ больших данных, с 2025 года по настоящее время.</p></div>
+    <div><h3>Высший колледж «Болашак», Караганда</h3><p>Информационная безопасность, 2022–2025. GPA 3.81.</p></div>
+    <p class="mono">Python · SQL · C# · Java<br>Русский · казахский · английский B2</p>
+  </div>
+</section>
+
+<section>
+  <h2>Опыт</h2>
+  <div class="stack">
+    <div><h3>TAYADA KZ, руководитель по аналитике данных и ИИ</h3><p class="mono">09.2025 – 05.2026</p><p>Оптимизировал бизнес-процессы с помощью аналитики и AI, автоматизировал воронки в Битрикс24, работал с МойСклад, 1С и ReKassa, помогал настраивать рекламу.</p></div>
+    <div><h3>Kaspi Bank, техническая поддержка клиентов</h3><p class="mono">06.2024 – 09.2024</p><p>Диагностировал обращения и решал технические вопросы пользователей.</p></div>
+    <div><h3>Студенческая поликлиника №1, Караганда, стажёр</h3><p class="mono">10.2023 – 03.2024</p><p>Поддерживал базы данных, компьютеры, локальную сеть и телефонию.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Чему хочу научиться</h2>
+  <div class="stack">
+    <ul>
+      <li>Делать веб-продукты на <b>Next.js</b> и выкатывать их на <b>Vercel</b>.</li>
+      <li>Работать с <b>Firebase</b>, платежами через <b>Stripe</b> и фоновыми задачами в <b>Trigger.dev</b>.</li>
+      <li>Уверенно разрабатывать с <b>Claude Code</b>: ставить задачи, проверять результат, понимать каждый изменённый файл.</li>
+      <li>Работать в команде через <b>Git</b>: ветки, pull request, code review.</li>
+      <li>Доводить свои функции до продакшена и вырасти в AI Product Engineer.</li>
+    </ul>
+    <p class="mono">Эту страницу я сделал с помощью AI-ассистента Claude на основе своего резюме.</p>
+  </div>
+</section>
+</main>
+<script>
+const root = document.documentElement;
+document.getElementById('themeToggle').onclick = () => {
+  const system = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  const current = root.dataset.theme || system;
+  root.dataset.theme = current === 'dark' ? 'light' : 'dark';
+};
+</script>
+</body>
+</html>
